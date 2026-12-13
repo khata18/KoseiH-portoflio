@@ -1,89 +1,86 @@
 ---
 layout: cv
-title: Isaac Newtons's CV
+title: Kosei Hatakenaka's Resume
 ---
-# Isaac Newton
-Physicist, Mathematician, Cambridge professor.
+# Kosei Hatakenaka
+Computer Science student, IT technician, and web developer.
 
 <div id="webaddress">
-<a href="isaac@applesdofall.org">isaac@applesdofall.org</a>
-| <a href="http://en.wikipedia.org/wiki/Isaac_Newton">My wikipedia page</a>
+<a href="mailto:hat24027@gmail.com">hat24027@gmail.com</a>
+| <a href="https://linkedin.com/in/koseih">linkedin.com/in/koseih</a>
 </div>
-
-
-## Currently
-
-Standing on the shoulders of giants
-
-### Specialized in
-
-Laws of motion, gravitation, minting coins, disliking [Robert Hooke](http://en.wikipedia.org/wiki/Robert_Hooke)
-
-
-### Research interests
-
-Cooling, power series, optics, alchemy, planetary motions, apples.
 
 
 ## Education
 
-`1654-1660`
-__The King's School, Grantham.__
+`Expected June 2028`
+__Brigham Young University-Idaho__, Rexburg, ID
 
-`June 1661 - now`
-__Trinity College, Cambridge__
-
-- Sizar
-
-`1667 - death`
-__Trinity College, Cambridge__
-
-- Fellow
+- Bachelor of Science in Computer Science, Minor: Data Science
 
 
+## Certification
 
-## Awards
+`October 2026`
+__Adobe Workfront Foundations__, Adobe Customer Experience Certification Program
 
-`2012`
-President, *Royal Society*, London, UK
+- Developed foundational knowledge of Workfront cross-team collaboration, planning and platform integrations.
 
-Associate, *French Academy of Science*, Paris, France
-
-
-
-## Publications
-
-<!-- A list is also available [online](http://scholar.google.co.uk/citations?user=LTOTl0YAAAAJ) -->
-
-### Journals
-
-`1669`
-Newton Sir I, De analysi per æquationes numero terminorum infinitas. 
-
-`1669`
-Lectiones opticæ.
-
-etc. etc. etc.
-
-### Patents
-
-`2012`
-Infinitesimal calculus for solutions to physics problems, [SMBC](http://www.techdirt.com/articles/20121011/09312820678/if-patents-had-been-around-time-newton.shtml) patent 001
+`Expected November 2026`
+__Adobe Workfront Core Developer - Professional__, Adobe Customer Experience Certification Program
 
 
-## Occupation
+## Experience
 
-`1600`
-__Royal Mint__, London
+`July 2026 - Present`
+__Information Technology Unified Communications Technician__, Brigham Young University-Idaho, Rexburg, ID
 
-- Warden
-- Minted coins
+- Troubleshoot Cisco and Webex phone issues for campus staff and faculty, resolving about 20 tickets a week by checking settings in the Cisco admin portal, testing lines, and escalating to system administrators
+- Audited 10,000+ phone directory records by exporting them from the Cisco admin portal into Excel, flagging 40+ mismatched, incomplete, and dead entries for correction
 
-`1600`
-__Lucasian professor of Mathematics__, Cambridge University
+`January 2025 - June 2026`
+__Information Technology Support Technician__, Brigham Young University-Idaho, Rexburg, ID
+
+- Diagnosed and resolved hardware, OS, and software issues on Windows and Mac computers through systematic debugging, closing over 90% of assigned tickets
+- Updated 5 knowledge base articles with new fixes for recurring computer issues, giving 20+ technicians consistent troubleshooting steps
+
+`October 2025 - December 2025`
+__Software Engineer Intern__, Choicetech Korea, Yong-in, South Korea
+
+- Migrated an existing pre-production Node.js website to Next.js and redesigned the interface to improve usability
+- Cut post-sales support requests by 50% by launching a platform where customers select their product and get its setup video
+- Built a feature that generates a shareable link and QR code for each product search, so customers can save their tutorial and come back to it
+- Partnered with a senior engineer and the sales team to turn client feedback into UI/UX improvements to navigation, product search, and video playback
+
+`August 2023 - December 2024`
+__Tech Sales__, Choicetech Korea
+
+- Drove nearly 60% of company sales (about \$5,000 per event) as the on-site rep at international trade expos, demoing products to distributors and customers
+- Reduced client onboarding from 4 hours to 2 by turning technical features into presentations and videos with engineering and marketing, training 30+ international clients
 
 
+## Projects
 
-<!-- ### Footer
+`August 2026`
+__Cebu Bohol Happy Tours Website__, HTML, CSS, JavaScript, Node.js, Google Places API
 
-Last updated: May 2013 -->
+- Engineered a website for a Cebu and Bohol tour company with no photo library, building a Node.js script that pulls destination photos from the Google Places API and saves them to JSON.
+- Slashed hosting and data costs to about \$0.17 in API usage by fetching data once at build time and serving it as a static file, with no server or database
+- Increased customer inquiries by nearly 70%, to about 600, for the tour company by launching the website that showcases each destination with photos
+
+`Expected January 2027`
+__YPDS Water Utility Dashboard__, HTML, CSS, TypeScript, Next.js
+
+- Building a website and billing platform for a water utility company in Cebu, Philippines, working directly with the client to define requirements
+- Completed the public-facing site (home, about, contact) with shared layouts and routing in Next.js and TypeScript
+
+
+## Technical Skills
+
+### Languages
+
+Python, HTML/CSS, JavaScript, TypeScript, SQL, C#
+
+### Technologies and Frameworks
+
+Next.js, React, Node.js, Tailwind CSS, Git/GitHub, Shopify

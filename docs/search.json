@@ -33,9 +33,9 @@
   {
     "objectID": "resume.html",
     "href": "resume.html",
-    "title": "Isaac Newtons’s CV",
+    "title": "Kosei Hatakenaka’s Resume",
     "section": "",
-    "text": "Physicist, Mathematician, Cambridge professor.\n\nisaac@applesdofall.org | My wikipedia page\n\n\n\nStanding on the shoulders of giants\n\n\nLaws of motion, gravitation, minting coins, disliking Robert Hooke\n\n\n\nCooling, power series, optics, alchemy, planetary motions, apples.\n\n\n\n\n1654-1660 The King’s School, Grantham.\nJune 1661 - now Trinity College, Cambridge\n\nSizar\n\n1667 - death Trinity College, Cambridge\n\nFellow\n\n\n\n\n2012 President, Royal Society, London, UK\nAssociate, French Academy of Science, Paris, France\n\n\n\n\n\n\n1669 Newton Sir I, De analysi per æquationes numero terminorum infinitas.\n1669 Lectiones opticæ.\netc. etc. etc.\n\n\n\n2012 Infinitesimal calculus for solutions to physics problems, SMBC patent 001\n\n\n\n\n1600 Royal Mint, London\n\nWarden\nMinted coins\n\n1600 Lucasian professor of Mathematics, Cambridge University"
+    "text": "Computer Science student, IT technician, and web developer.\n\nhat24027@gmail.com | linkedin.com/in/koseih\n\n\n\nExpected June 2028 Brigham Young University-Idaho, Rexburg, ID\n\nBachelor of Science in Computer Science, Minor: Data Science\n\n\n\n\nOctober 2026 Adobe Workfront Foundations, Adobe Customer Experience Certification Program\n\nDeveloped foundational knowledge of Workfront cross-team collaboration, planning and platform integrations.\n\nExpected November 2026 Adobe Workfront Core Developer - Professional, Adobe Customer Experience Certification Program\n\n\n\nJuly 2026 - Present Information Technology Unified Communications Technician, Brigham Young University-Idaho, Rexburg, ID\n\nTroubleshoot Cisco and Webex phone issues for campus staff and faculty, resolving about 20 tickets a week by checking settings in the Cisco admin portal, testing lines, and escalating to system administrators\nAudited 10,000+ phone directory records by exporting them from the Cisco admin portal into Excel, flagging 40+ mismatched, incomplete, and dead entries for correction\n\nJanuary 2025 - June 2026 Information Technology Support Technician, Brigham Young University-Idaho, Rexburg, ID\n\nDiagnosed and resolved hardware, OS, and software issues on Windows and Mac computers through systematic debugging, closing over 90% of assigned tickets\nUpdated 5 knowledge base articles with new fixes for recurring computer issues, giving 20+ technicians consistent troubleshooting steps\n\nOctober 2025 - December 2025 Software Engineer Intern, Choicetech Korea, Yong-in, South Korea\n\nMigrated an existing pre-production Node.js website to Next.js and redesigned the interface to improve usability\nCut post-sales support requests by 50% by launching a platform where customers select their product and get its setup video\nBuilt a feature that generates a shareable link and QR code for each product search, so customers can save their tutorial and come back to it\nPartnered with a senior engineer and the sales team to turn client feedback into UI/UX improvements to navigation, product search, and video playback\n\nAugust 2023 - December 2024 Tech Sales, Choicetech Korea\n\nDrove nearly 60% of company sales (about $5,000 per event) as the on-site rep at international trade expos, demoing products to distributors and customers\nReduced client onboarding from 4 hours to 2 by turning technical features into presentations and videos with engineering and marketing, training 30+ international clients\n\n\n\n\nAugust 2026 Cebu Bohol Happy Tours Website, HTML, CSS, JavaScript, Node.js, Google Places API\n\nEngineered a website for a Cebu and Bohol tour company with no photo library, building a Node.js script that pulls destination photos from the Google Places API and saves them to JSON.\nSlashed hosting and data costs to about $0.17 in API usage by fetching data once at build time and serving it as a static file, with no server or database\nIncreased customer inquiries by nearly 70%, to about 600, for the tour company by launching the website that showcases each destination with photos\n\nExpected January 2027 YPDS Water Utility Dashboard, HTML, CSS, TypeScript, Next.js\n\nBuilding a website and billing platform for a water utility company in Cebu, Philippines, working directly with the client to define requirements\nCompleted the public-facing site (home, about, contact) with shared layouts and routing in Next.js and TypeScript\n\n\n\n\n\n\nPython, HTML/CSS, JavaScript, TypeScript, SQL, C#\n\n\n\nNext.js, React, Node.js, Tailwind CSS, Git/GitHub, Shopify"
   },
   {
     "objectID": "resume.html#currently",
@@ -47,9 +47,9 @@
   {
     "objectID": "resume.html#education",
     "href": "resume.html#education",
-    "title": "Isaac Newtons’s CV",
+    "title": "Kosei Hatakenaka’s Resume",
     "section": "",
-    "text": "1654-1660 The King’s School, Grantham.\nJune 1661 - now Trinity College, Cambridge\n\nSizar\n\n1667 - death Trinity College, Cambridge\n\nFellow"
+    "text": "Expected June 2028 Brigham Young University-Idaho, Rexburg, ID\n\nBachelor of Science in Computer Science, Minor: Data Science"
   },
   {
     "objectID": "resume.html#awards",
@@ -363,5 +363,33 @@
       "Story Telling",
       "Project 3"
     ]
+  },
+  {
+    "objectID": "resume.html#certification",
+    "href": "resume.html#certification",
+    "title": "Kosei Hatakenaka’s Resume",
+    "section": "",
+    "text": "October 2026 Adobe Workfront Foundations, Adobe Customer Experience Certification Program\n\nDeveloped foundational knowledge of Workfront cross-team collaboration, planning and platform integrations.\n\nExpected November 2026 Adobe Workfront Core Developer - Professional, Adobe Customer Experience Certification Program"
+  },
+  {
+    "objectID": "resume.html#experience",
+    "href": "resume.html#experience",
+    "title": "Kosei Hatakenaka’s Resume",
+    "section": "",
+    "text": "July 2026 - Present Information Technology Unified Communications Technician, Brigham Young University-Idaho, Rexburg, ID\n\nTroubleshoot Cisco and Webex phone issues for campus staff and faculty, resolving about 20 tickets a week by checking settings in the Cisco admin portal, testing lines, and escalating to system administrators\nAudited 10,000+ phone directory records by exporting them from the Cisco admin portal into Excel, flagging 40+ mismatched, incomplete, and dead entries for correction\n\nJanuary 2025 - June 2026 Information Technology Support Technician, Brigham Young University-Idaho, Rexburg, ID\n\nDiagnosed and resolved hardware, OS, and software issues on Windows and Mac computers through systematic debugging, closing over 90% of assigned tickets\nUpdated 5 knowledge base articles with new fixes for recurring computer issues, giving 20+ technicians consistent troubleshooting steps\n\nOctober 2025 - December 2025 Software Engineer Intern, Choicetech Korea, Yong-in, South Korea\n\nMigrated an existing pre-production Node.js website to Next.js and redesigned the interface to improve usability\nCut post-sales support requests by 50% by launching a platform where customers select their product and get its setup video\nBuilt a feature that generates a shareable link and QR code for each product search, so customers can save their tutorial and come back to it\nPartnered with a senior engineer and the sales team to turn client feedback into UI/UX improvements to navigation, product search, and video playback\n\nAugust 2023 - December 2024 Tech Sales, Choicetech Korea\n\nDrove nearly 60% of company sales (about $5,000 per event) as the on-site rep at international trade expos, demoing products to distributors and customers\nReduced client onboarding from 4 hours to 2 by turning technical features into presentations and videos with engineering and marketing, training 30+ international clients"
+  },
+  {
+    "objectID": "resume.html#projects",
+    "href": "resume.html#projects",
+    "title": "Kosei Hatakenaka’s Resume",
+    "section": "",
+    "text": "August 2026 Cebu Bohol Happy Tours Website, HTML, CSS, JavaScript, Node.js, Google Places API\n\nEngineered a website for a Cebu and Bohol tour company with no photo library, building a Node.js script that pulls destination photos from the Google Places API and saves them to JSON.\nSlashed hosting and data costs to about $0.17 in API usage by fetching data once at build time and serving it as a static file, with no server or database\nIncreased customer inquiries by nearly 70%, to about 600, for the tour company by launching the website that showcases each destination with photos\n\nExpected January 2027 YPDS Water Utility Dashboard, HTML, CSS, TypeScript, Next.js\n\nBuilding a website and billing platform for a water utility company in Cebu, Philippines, working directly with the client to define requirements\nCompleted the public-facing site (home, about, contact) with shared layouts and routing in Next.js and TypeScript"
+  },
+  {
+    "objectID": "resume.html#technical-skills",
+    "href": "resume.html#technical-skills",
+    "title": "Kosei Hatakenaka’s Resume",
+    "section": "",
+    "text": "Python, HTML/CSS, JavaScript, TypeScript, SQL, C#\n\n\n\nNext.js, React, Node.js, Tailwind CSS, Git/GitHub, Shopify"
   }
 ]
